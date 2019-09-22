@@ -1,0 +1,1 @@
+[Technology Trends in Data Science](https://youtu.be/050cEFdcD_A)
